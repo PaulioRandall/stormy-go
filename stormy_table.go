@@ -1,9 +1,8 @@
 package stormy
 
 import (
-	"github.com/PaulioRandall/randalls-spellbook/pkg/sqlick"
-
-	"github.com/PaulioRandall/randalls-spellbook/pkg/wizzard"
+		"github.com/PaulioRandall/stormy/sqlick"
+		"github.com/PaulioRandall/stormy/wizzard"
 )
 
 // Table returns the full table details of the passed

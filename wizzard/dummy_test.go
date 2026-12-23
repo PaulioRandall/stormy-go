@@ -8,7 +8,7 @@ import (
 	_ "github.com/glebarez/go-sqlite"
 	"github.com/stretchr/testify/require"
 
-	"github.com/PaulioRandall/randalls-spellbook/pkg/sqlick"
+		"github.com/PaulioRandall/stormy/sqlick"
 )
 
 type Dummy struct {

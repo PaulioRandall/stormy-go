@@ -3,7 +3,7 @@ package stormy
 import (
 	"database/sql"
 
-	"github.com/PaulioRandall/randalls-spellbook/pkg/wizzard"
+		"github.com/PaulioRandall/stormy/wizzard"
 )
 
 // Operation is the function type used for [Stormy.Custom]

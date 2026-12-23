@@ -13,7 +13,7 @@ import (
 
 	"github.com/PaulioRandall/sin-go"
 
-	"github.com/PaulioRandall/randalls-spellbook/pkg/wizzard"
+	"github.com/PaulioRandall/stormy/wizzard"
 )
 
 // Stormy is the core type for interfacing with the

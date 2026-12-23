@@ -1,7 +1,7 @@
 package stormy
 
 import (
-	"github.com/PaulioRandall/randalls-spellbook/pkg/wizzard"
+		"github.com/PaulioRandall/stormy/wizzard"
 )
 
 // Create creates tables from models of the passed objects.

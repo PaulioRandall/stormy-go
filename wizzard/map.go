@@ -5,7 +5,7 @@ import (
 	"errors"
 	"reflect"
 
-	"github.com/PaulioRandall/randalls-spellbook/pkg/sqlick"
+		"github.com/PaulioRandall/stormy/sqlick"
 )
 
 // Map parses the object and modifies the resultant model

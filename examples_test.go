@@ -3,7 +3,7 @@ package stormy
 import (
 	"fmt"
 
-		"github.com/PaulioRandall/stormy/wizzard"
+	"github.com/PaulioRandall/stormy-go/wizzard"
 )
 
 func ExampleOpenMode() {

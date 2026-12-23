@@ -5,7 +5,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-		"github.com/PaulioRandall/stormy/sqlick"
+	"github.com/PaulioRandall/stormy-go/sqlick"
 )
 
 func Test_Stormy_Create_1(t *testing.T) {

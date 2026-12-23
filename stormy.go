@@ -13,7 +13,7 @@ import (
 
 	"github.com/PaulioRandall/sin-go"
 
-	"github.com/PaulioRandall/stormy/wizzard"
+	"github.com/PaulioRandall/stormy-go/wizzard"
 )
 
 // Stormy is the core type for interfacing with the

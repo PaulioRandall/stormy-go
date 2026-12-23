@@ -1,8 +1,8 @@
 package stormy
 
 import (
-		"github.com/PaulioRandall/stormy/sqlick"
-		"github.com/PaulioRandall/stormy/wizzard"
+	"github.com/PaulioRandall/stormy-go/sqlick"
+	"github.com/PaulioRandall/stormy-go/wizzard"
 )
 
 // Table returns the full table details of the passed

@@ -1,7 +1,5 @@
 github.com/PaulioRandall/nidoking-go v0.0.0-20261223220518-a379a9783038 h1:hRZlt4yptEY8cRAtezpa+UEFQfSWtqejYX0yxu7H8aQ=
 github.com/PaulioRandall/nidoking-go v0.0.0-20261223220518-a379a9783038/go.mod h1:PyikJpZkd/uYcA6AwWFO+y4cgCZ1R0nqryjeqYK3SOY=
-github.com/PaulioRandall/randalls-spellbook v0.0.0-20261223223955-b18abd217411 h1:tR/JtWympAJJaPxbyvq2fr4USTAx0mClB0ITQVOPyBU=
-github.com/PaulioRandall/randalls-spellbook v0.0.0-20261223223955-b18abd217411/go.mod h1:BtxcP4MOD6KWM/Rms2kbpzJQnCdKsAkq6FKKc7zvPZk=
 github.com/PaulioRandall/sin-go v0.0.0-20261223220402-491c6c66f515 h1:AwTVV2RsjiFb3xOaPdqNTZrQ25TrD4KiGuBuOFLswh0=
 github.com/PaulioRandall/sin-go v0.0.0-20261223220402-491c6c66f515/go.mod h1:f6U5k5KcgVgNGSVYMR+mZGm5kNnEkevxYVy8ZbhXG4A=
 github.com/dustin/go-humanize v1.0.1 h1:GzkhY7T5VNhEkwH0PVJgjz+fX1rhBrR7pRT3mDkpeCY=
@@ -24,10 +22,10 @@ github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWD
 github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg=
 go.yaml.in/yaml/v3 v3.0.5 h1:N6y/pJk8buWs9NY5ERU2HSMfm+IuD/OtfdAnq6kESPw=
 go.yaml.in/yaml/v3 v3.0.5/go.mod h1:HVTZu1O7/Vkt2N+BFy8Zza+lnLsABggaTM2ZpNIGuKg=
-golang.org/x/mod v0.37.0 h1:vF1DjpVEshcIqoEaauuHebaLk1O1forxjxBaVn884JQ=
-golang.org/x/mod v0.37.0/go.mod h1:m8S8VeM9r4dzDwjrKO0a1sZP3YjeMamRRlD+fmR2Q/0=
-golang.org/x/sync v0.21.0 h1:HLII4xRRTtCRkxYp4HNFF0Js/Og6q2i++KXbg0gHCwM=
-golang.org/x/sync v0.21.0/go.mod h1:9xrNwdLfx4jkKbNva9FpL6vEN7evnE43NNNJQ2LF3+0=
+golang.org/x/mod v0.38.0 h1:MECBjubtXD7yj4HrhIUcywNaGeNVUdfVnxmPajOk4yk=
+golang.org/x/mod v0.38.0/go.mod h1:V6Xz0pq8TQ3dGqVQ1FVHuelZpAL0uNhSkk9ogYP3c40=
+golang.org/x/sync v0.22.0 h1:SZjpbeLmrCk4xhRSZFNZW5gFUeCeFgjekvI/+gfScek=
+golang.org/x/sync v0.22.0/go.mod h1:9xrNwdLfx4jkKbNva9FpL6vEN7evnE43NNNJQ2LF3+0=
 golang.org/x/sys v0.6.0/go.mod h1:oPkhp1MJrh7nUepCBck5+mAzfO9JrbApNNgaTdGDITg=
 golang.org/x/sys v0.47.0 h1:o7XGOvZQCADBQQ4Y7VNq2dRWQR7JmOUW8Kxx4ZsNgWs=
 golang.org/x/sys v0.47.0/go.mod h1:4GL1E5IUh+htKOUEOaiffhrAeqysfVGipDYzABqnCmw=

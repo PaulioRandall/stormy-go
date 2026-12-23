@@ -5,7 +5,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-		"github.com/PaulioRandall/stormy/sqlick"
+	"github.com/PaulioRandall/stormy-go/sqlick"
 )
 
 type TestTable struct {

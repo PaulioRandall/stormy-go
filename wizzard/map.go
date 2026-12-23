@@ -5,7 +5,7 @@ import (
 	"errors"
 	"reflect"
 
-		"github.com/PaulioRandall/stormy/sqlick"
+	"github.com/PaulioRandall/stormy-go/sqlick"
 )
 
 // Map parses the object and modifies the resultant model

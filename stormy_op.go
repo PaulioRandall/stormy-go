@@ -3,7 +3,7 @@ package stormy
 import (
 	"database/sql"
 
-		"github.com/PaulioRandall/stormy/wizzard"
+	"github.com/PaulioRandall/stormy-go/wizzard"
 )
 
 // Operation is the function type used for [Stormy.Custom]

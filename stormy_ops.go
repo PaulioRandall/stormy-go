@@ -1,7 +1,7 @@
 package stormy
 
 import (
-		"github.com/PaulioRandall/stormy/wizzard"
+	"github.com/PaulioRandall/stormy-go/wizzard"
 )
 
 // Create creates tables from models of the passed objects.

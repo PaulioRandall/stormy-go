@@ -16,7 +16,7 @@ func Example() {
 		Rating float64
 	}
 
-	st, err := Open(":memory:")
+	st, err := stormy.Open(":memory:")
 	if err != nil {
 		log.Fatal(err)
 	}
